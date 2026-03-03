@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProgramaFallidoDos/ProgramaFallidoDos.csproj" Id="2d49150b-695d-4a90-9091-4a806f4e80ca" />
+  <Project Path="ProgramaFallidoTres/ProgramaFallidoTres.csproj" Id="b5e715bd-60c5-44da-b90e-9fcf39121690" />
+  <Project Path="ProgramaFallidoUno/ProgramaFallidoUno.csproj" />
+  <Project Path="ProgramaFuncional/ProgramaFuncional.csproj" />
+</Solution>
